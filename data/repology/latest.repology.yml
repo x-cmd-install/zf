@@ -98,12 +98,23 @@
     - i@m.mmlb.dev
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: zf
   visiblename: zf
   version: 0.10.3-unstable-2025-10-14
   origversion: null
   status: outdated
+  summary: Commandline fuzzy finder that prioritizes matches on filenames
+  maintainers:
+    - i@m.mmlb.dev
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: zf
+  visiblename: zf
+  version: 0.11.0
+  origversion: null
+  status: newest
   summary: Commandline fuzzy finder that prioritizes matches on filenames
   maintainers:
     - i@m.mmlb.dev
