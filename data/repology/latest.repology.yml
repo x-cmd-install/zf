@@ -120,3 +120,27 @@
     - i@m.mmlb.dev
   licenses:
     - MIT
+- repo: vaur
+  srcname: zf
+  binname: zf
+  visiblename: zf
+  version: 0.11.0
+  origversion: 0.11.0-1
+  status: newest
+  summary: a commandline fuzzy finder designed for filtering filepaths
+  maintainers:
+    - natecraddock@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: zf-bin
+  binname: zf-bin
+  visiblename: zf-bin
+  version: 0.10.2
+  origversion: 0.10.2-1
+  status: outdated
+  summary: A commandline fuzzy finder designed for filtering filepaths
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
